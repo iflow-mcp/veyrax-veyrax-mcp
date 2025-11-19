@@ -1,7 +1,10 @@
 {
-    "name": "veyrax-mcp",
+    "name": "@iflow-mcp/veyrax-mcp",
     "version": "1.0.0",
     "main": "dist/index.js",
+    "bin": {
+        "veyrax-mcp": "dist/index.js"
+    },
     "scripts": {
         "start": "node dist/index.js",
         "build": "tsc"
